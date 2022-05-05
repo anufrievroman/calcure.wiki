@@ -1,8 +1,6 @@
-## Key bindings
-
 Besides key bindings listed below, various vim-style key binding (`ZZ`, `ZQ` etc) and dedicated buttons (`home` etc) are supported as well.
 
-### General
+## General
 
 `space` · Switch between calendar and tasks
 
@@ -15,7 +13,7 @@ Besides key bindings listed below, various vim-style key binding (`ZZ`, `ZQ` etc
 `q` · quit
 
 
-### Calendar view
+## Calendar view
 
 `n`,`l`,`↓`  · Next month
 
@@ -44,7 +42,7 @@ Besides key bindings listed below, various vim-style key binding (`ZZ`, `ZQ` etc
 `G` - return to current month
 
 
-### Tasks view
+## Tasks view
 
 `a` · Add a task
 
