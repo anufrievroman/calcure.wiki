@@ -4,6 +4,7 @@ In this wiki, you'll find most of what you need to know about Calcure.
 ## Contents
 
 - [Settings](https://github.com/anufrievroman/calcure/wiki/Settings)
+- [Default config file](https://github.com/anufrievroman/calcure/wiki/Default-config.ini)
 - [Key bindings](https://github.com/anufrievroman/calcure/wiki/Key-bindings)
-- [User argument](https://github.com/anufrievroman/calcure/wiki/User-arguments)
+- [User arguments](https://github.com/anufrievroman/calcure/wiki/User-arguments)
 - [Contribution](https://github.com/anufrievroman/calcure/wiki/Contribution)
