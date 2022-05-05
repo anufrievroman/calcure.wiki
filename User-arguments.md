@@ -10,10 +10,7 @@ Calcure can be started in special mods using the following user arguments:
 
 `-v` · Print the version and exit
 
-`--folder=FOLDERNAME` - Use datafiles (events and tasks) stored in a specific folder. For example, if you want to have separate databases for work and for personal things, you can start as:
-
-`calcure --folder=$HOME/.calcure/work` or `calcure --folder=$HOME/.calcure/personal`
-
+`--folder=FOLDERNAME` - Use datafiles (events and tasks) stored in a specific folder. For example, if you want to have separate databases for work and for personal things, you can start as: `calcure --folder=$HOME/.calcure/work` or `calcure --folder=$HOME/.calcure/personal`
 The same effect can also be achieved with the `--config` argument, as explained below.
 
 `--config=CONFIGFILE.ini` - Use specific config file instead of the default one. For example, if you want to separate not only datafiles, like in the previous example, but other settings too, you can run the program with alternative config as:
