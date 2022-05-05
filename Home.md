@@ -1,7 +1,7 @@
 Welcome to the calcure wiki!
 
 ## Contents
-- Settings
+- [Settings](https://github.com/anufrievroman/calcure/wiki/Settings)
 - User arguments
-- Contribution
+- [Contribution](https://github.com/anufrievroman/calcure/wiki/Contribution)
 
