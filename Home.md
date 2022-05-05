@@ -1,4 +1,5 @@
-Welcome to the Calcure wiki. Here you'll find most of what you need to know about Calcure.
+Calcure is a modern TUI calendar and task manager with customizable interface. The program manages your events and tasks, displays birthdays from your [abook](https://abook.sourceforge.io/), and can import events and tasks from [calcurse](https://github.com/lfos/calcurse) and [taskwarrior](https://github.com/GothenburgBitFactory/taskwarrior).
+In this wiki, you'll find most of what you need to know about Calcure.
 
 ## Contents
 
