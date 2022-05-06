@@ -2,113 +2,63 @@ At first launch, Calcure creates `config.ini` file in `.configs/calcure` directo
 
 ## General settings
 
-`folder_with_datafiles = /home/username/.config/calcure`
+`folder_with_datafiles = /home/username/.config/calcure` - Folder where the data files with tasks and event will be stored
 
-Folder where the data files with tasks and event will be stored
+`calcurse_todo_file = /home/username/.local/share/calcurse/todo` - File from Calcurse application from which Calcure will import tasks
 
-`calcurse_todo_file = /home/username/.local/share/calcurse/todo`
+`calcurse_events_file = /home/username/.local/share/calcurse/apts` - File from Calcurse application from which Calcure will import appointments
 
-File from Calcurse application from which Calcure will import tasks
+`taskwarrior_folder = /home/username/.task` - File from Taskwarrior application from which Calcure will import tasks
 
-`calcurse_events_file = /home/username/.local/share/calcurse/apts`
+`default_view = calendar` - Default screen on which the program starts. Alternative values are: `journal` or `help`
 
-File from Calcurse application from which Calcure will import appointments
+`birthdays_from_abook = Yes` - Would you like to display birthdays from the contacts in your abook application?
 
-`taskwarrior_folder = /home/username/.task`
+`show_keybindings = Yes` - Would you like to display hits about basic keybinding in the footer?
 
-File from Taskwarrior application from which Calcure will import tasks
+`privacy_mode = No` - Would you like to start Calcure in the privacy mode, in which all items are obfuscated?
 
-`default_view = calendar`
+`show_weather = No` - Would you like to display a weather widget in the top right corner? Note that loading weather slows down the launch.
 
-Default screen on which the program starts. Alternative values are: `journal` or `help`
+`weather_city = ` - City for which weather will be loaded. If empty, Calcure will determine it from your IP.
 
-`birthdays_from_abook = Yes`
+Minimal indicators of the days in the monthly view. If switched to `No`, the background will be filled:
 
-Would you like to display birthdays from the contacts in your abook application?
-
-`show_keybindings = Yes`
-
-Would you like to display hits about basic keybinding in the footer?
-
-`privacy_mode = No`
-
-Would you like to start Calcure in the privacy mode, in which all items are obfuscated?
-
-`show_weather = No`
-
-Would you like to display a weather widget in the top right corner? Note that loading weather slows down the launch.
-
-`weather_city = `
-
-City for which weather will be loaded. If empty, Calcure will determine it from your IP.
-
-`minimal_today_indicator = Yes`
+`minimal_today_indicator = Yes` 
 
 `minimal_days_indicator = Yes`
 
 `minimal_weekend_indicator = Yes`
 
-Minimal indicators of the days in the monthly view. If switched to `No`, the background will be filled.
+`show_calendar_boarders = No` - In monthly view, show the borders between days.
 
-`show_calendar_boarders = No`
+`cut_titles_by_cell_length = No` - In monthly view, cut the event titles if they are longer than the length of a cell representing this day. Switched on automatically if previous option is Yes.
 
-In monthly view, show the borders between days.
+`ask_confirmations = Yes` - Would you like to be asked for confirmations of destructive actions (like deletes) and exit?
 
-`cut_titles_by_cell_length = No`
+`use_unicode_icons = Yes` - Would you like to use Unicode icons? If `No`, ASCII symbols will be used. Useful for old terminals not supporting Unicode.
 
-In monthly view, cut the event titles if they are longer than the length of a cell representing this day. Switched on automatically if previous option is `Yes`.
+`show_current_time = No` - Would you like to display a widget with current time?
 
-`ask_confirmations = Yes`
+`show_holidays = Yes` - Would you like to see holidays in specified country?
 
-Would you like to be asked for confirmations of destructive actions (like deletes) and exit?
+`holiday_country = UnitedStates` - Countly for which holidays are loaded. [List of available holidays](https://python-holidays.readthedocs.io/en/latest/).
 
-`use_unicode_icons = Yes`
+`show_nothing_planned = Yes` - Would you like to see "Nothing is planned..." if the day or journal is empty?
 
-Would you like to use Unicode icons? If `No`, ASCII symbols will be used. Useful for old terminals not supporting Unicode.
+`use_persian_calendar = No` - Would you like to display calendar in Persian (Iranian) format instead of Gregorian?
 
-`show_current_time = No`
+`start_week_day = 1` - Which day should be considered start of the week? For examples, Monday is `1` etc.
 
-Would you like to display a widget with current time?
+`weekend_days = 6,7` - Which days should be highlighted as weekend? For example, to highlight Saturday and Sunday it should be `6,7`
 
-`show_holidays = Yes`
+`refresh_interval = 1` - Interval in seconds between screen refresh when a timer is counting. If you feel the screen is flickering every second, increase this parameter.
 
-Would you like to see holidays in specified country?
+`split_screen = Yes` - Would you like to start Calcure with a split calendar/journal view?
 
-`holiday_country = UnitedStates`
+`right_pane_percentage = 25` - Size of the right pane in percentage. Should be an integer number between 5 and 95.
 
-Countly for which holidays are loaded. [List of available holidays](https://python-holidays.readthedocs.io/en/latest/).
-
-`show_nothing_planned = Yes`
-
-Would you like to see "Nothing is planned..." if the day or journal is empty?
-
-`use_persian_calendar = No`
-
-Would you like to display calendar in Persian (Iranian) format instead of Gregorian?
-
-`start_week_day = 1`
-
-Which day should be considered start of the week? For examples, Monday is `1` etc.
-
-`weekend_days = 6,7`
-
-Which days should be highlighted as weekend? For example, to highlight Saturday and Sunday it should be `6,7`
-
-`refresh_interval = 1`
-
-Interval in seconds between screen refresh when a timer is counting. If you feel the screen is flickering every second, increase this parameter.
-
-`split_screen = Yes`
-
-Would you like to start Calcure with a split calendar/journal view?
-
-`right_pane_percentage = 25`
-
-Size of the right pane in percentage. Should be an integer number between 5 and 95.
-
-`journal_header = JOURNAL`
-
-Header that is displayed for the journal screen
+`journal_header = JOURNAL` - Header that is displayed for the journal screen
 
 ## Icons
 
