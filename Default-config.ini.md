@@ -39,6 +39,7 @@ todo_icon = •
 important_icon = ‣
 timer_icon = ⌚
 separator_icon = │
+deadline_icon = ⚑
 
 [Colors]
 color_today = 2
@@ -52,6 +53,7 @@ color_prompts = 7
 color_confirmations = 1
 color_birthdays = 1
 color_holidays = 2
+color_deadlines = 3
 color_todo = 7
 color_done = 6
 color_title = 4
