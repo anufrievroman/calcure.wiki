@@ -15,7 +15,7 @@ Besides key bindings listed below, various vim-style key binding (`ZZ`, `ZQ` etc
 
 ## Calendar view
 
-`n`,`l`,`↓`  · Next month
+`n`,`j`,`↓`  · Next month
 
 `p`,`k`,`↑` · Previous month
 
