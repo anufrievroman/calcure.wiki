@@ -74,6 +74,10 @@ Besides key bindings listed below, various vim-style key binding (`ZZ`, `ZQ` etc
 
 `T` · Remove a timer
 
+`f` · Add/change a deadline for a task
+
+`F` · Remove a deadline for a task
+
 `m` · Move a task
 
 `s` · Toggle between task and subtask
