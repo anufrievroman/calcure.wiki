@@ -39,7 +39,7 @@ Besides key bindings listed below, various vim-style key binding (`ZZ`, `ZQ` etc
 
 `C` · Import events from Calcurse
 
-`G` - return to current month
+`G` · Return to current month
 
 
 ## Tasks view
