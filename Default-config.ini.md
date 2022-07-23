@@ -4,6 +4,7 @@ folder_with_datafiles = /home/username/.config/calcure
 calcurse_todo_file = /home/username/.local/share/calcurse/todo
 calcurse_events_file = /home/username/.local/share/calcurse/apts
 taskwarrior_folder = /home/username/.task
+language = en
 default_view = calendar
 birthdays_from_abook = Yes
 show_keybindings = Yes
