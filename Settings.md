@@ -49,7 +49,7 @@ taskwarrior_folder = /home/username/.task
 
 `show_holidays = Yes` - Would you like to see holidays in specified country?
 
-`holiday_country = UnitedStates` - Countly for which holidays are loaded. [List of available holidays](https://python-holidays.readthedocs.io/en/latest/).
+`holiday_country = UnitedStates` - Countly for which holidays are loaded. [List of available countries](https://python-holidays.readthedocs.io/en/latest/).
 
 
 ## Visual features
