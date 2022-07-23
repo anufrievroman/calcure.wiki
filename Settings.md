@@ -8,6 +8,8 @@ At first launch, Calcure creates `config.ini` file in `.configs/calcure` directo
 
 `calcurse_events_file = /home/username/.local/share/calcurse/apts` - File from Calcurse application from which Calcure will import appointments
 
+`language = en` - Language of application. At the moment only English (en), French (fr), and Russian (ru) are supported.
+
 `taskwarrior_folder = /home/username/.task` - File from Taskwarrior application from which Calcure will import tasks
 
 `default_view = calendar` - Default screen on which the program starts. Alternative values are: `journal` or `help`
