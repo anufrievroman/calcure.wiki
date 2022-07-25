@@ -19,7 +19,7 @@ taskwarrior_folder = /home/username/.task
 
 `split_screen = Yes` - Would you like to start Calcure with a split calendar/journal view?
 
-`language = en` - Language of application. At the moment only English (en), French (fr), and Russian (ru) are supported.
+`language = en` - Language of application. At the moment only English (en), French (fr), Russian (ru), and Italian (it) are supported.
 
 `default_view = calendar` - Default screen on which the program starts. Alternative values are: `journal` or `help`
 
