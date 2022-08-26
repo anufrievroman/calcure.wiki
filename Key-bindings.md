@@ -35,6 +35,8 @@ Besides key bindings listed below, various vim-style key binding (`ZZ`, `ZQ` etc
 
 `.` · Toggle privacy of an event
 
+`v` · Toggle between monthly and daily views
+
 `g` · Go to selected day
 
 `C` · Import events from Calcurse
