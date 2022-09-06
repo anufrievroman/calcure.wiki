@@ -23,6 +23,8 @@ taskwarrior_folder = /home/username/.task
 
 `default_view = calendar` - Default screen on which the program starts. Alternative values are: `journal` or `help`
 
+`default_calendar_view = montly` - Default view of be calendar. Can be `monthly` or `daily`.
+
 `use_persian_calendar = No` - Would you like to display calendar in Persian (Iranian) format instead of Gregorian?
 
 `start_week_day = 1` - Which day should be considered start of the week? For examples, Monday is `1` etc.
