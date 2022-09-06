@@ -51,6 +51,8 @@ taskwarrior_folder = /home/username/.task
 
 `show_holidays = Yes` - Would you like to see holidays in specified country?
 
+`one_timer_at_a_time = No` - Would you like to pause all other times when start a new one?
+
 `holiday_country = UnitedStates` - Country for which holidays are loaded. [List of available countries](https://python-holidays.readthedocs.io/en/latest/).
 
 
