@@ -1,3 +1,6 @@
+Calcure can sync to some cloud calendars in read only regime. To do that, you need to sync .ics file to your computer and point calcure to it. Below are the steps to do that:
+
+
 ## Syncing .ics file to your computer
 
 Install [vdirsyncer](https://vdirsyncer.pimutils.org/en/stable/index.html) to sync .ics files from your cloud to your computer, for example, using:
