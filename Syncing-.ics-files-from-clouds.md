@@ -56,7 +56,7 @@ Agree to create all necessary files and folders and run the following to sync:
 ```
 vdirsyncer sync
 ```
-This should sync your tasks and events into `.config/vdirsyncer/data`. If there are any sync issues, try deleting all synced files and deleting `.vdirsyncer` folder, and restart from `vdirsyncer discover`.
+This should sync your tasks and events into `.config/vdirsyncer/data`. 
 
 
 ## Reading from .ics file in Calcure
@@ -67,3 +67,7 @@ ics_task_files = /home/r/.config/vdirsyncer/data/tasks.ics
 ics_event_files = /home/r/.config/vdirsyncer/data/events.ics
 ```
 Run `calcure`.
+
+## Troubleshooting
+- If there are any sync issues, try deleting all synced files and deleting `.vdirsyncer` folder, and restart from `vdirsyncer discover`.
+- If calcure crashes with error `ValueError: A VCALENDAR must have at most one PRODID`, that means in your ics file there is more that one PRODID line. This sometimes happen in the Nextcloud. Of there might be no PRODID line, which may happen in icloud. This is a known error, which occurs in py-ics library. We are working to find a solution.
