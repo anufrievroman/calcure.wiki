@@ -3,13 +3,14 @@ Calcure can sync to some cloud calendars in read only regime. To do that, you ne
 
 ## Syncing .ics file to your computer
 
-Install [vdirsyncer](https://vdirsyncer.pimutils.org/en/stable/index.html) to sync .ics files from your cloud to your computer, for example, using:
+Install [vdirsyncer](https://vdirsyncer.pimutils.org/en/stable/index.html) to sync .ics files from your cloud calendar to your computer, for example, using:
 
 ```
 pip install vdirsyncer
 ```
 
 Create configuration file at `.config/vdirsyncer/config`. The example below is for Nextcloud server. For other servers, see the [tutorials here](https://vdirsyncer.readthedocs.io/en/stable/tutorials/index.html#servers).
+
 ```
 [general]
 status_path = "~/.vdirsyncer/status/"
@@ -69,8 +70,16 @@ Now add links to these files in your calcure config at `.config/calcure/config.i
 ics_task_files = /home/username/.config/vdirsyncer/data/tasks.ics
 ics_event_files = /home/username/.config/vdirsyncer/data/events.ics
 ```
-Run `calcure`.
+Run `calcure` and you should see the synced tasks and events.
+
+## Syncing periodically
+
+To periodically update ics file run (more details [here](http://vdirsyncer.pimutils.org/en/stable/tutorials/systemd-timer.html):
+```
+systemctl --user enable vdirsyncer.timer
+```
 
 ## Troubleshooting
+
 - If there are any sync issues, try deleting all synced files and deleting `.vdirsyncer` folder, and restart from `vdirsyncer discover`.
-- If calcure crashes with error `ValueError: A VCALENDAR must have at most one PRODID`, that means in your ics file there is more that one PRODID line. This sometimes happen in the Nextcloud. Of there might be no PRODID line, which may happen in icloud. This is a known error, which occurs in vdirsyncer. This error is mostly fixed.
+- If calcure crashes with error `ValueError: A VCALENDAR must have at most one PRODID`, that means in your ics file there is more than one PRODID line. This sometimes happen in the Nextcloud. Of there might be no PRODID line, which may happen in icloud. This is a known error, which occurs in vdirsyncer. This error is mostly fixed.
