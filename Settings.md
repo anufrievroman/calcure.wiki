@@ -29,7 +29,7 @@ ics_event_files = /home/username/.config/vdirsyncer/data/events1.ics,/home/usern
 
 `default_view = calendar` - Default screen on which the program starts. Alternative values are: `journal` or `help`
 
-`default_calendar_view = montly` - Default view of be calendar. Can be `monthly` or `daily`.
+`default_calendar_view = monthly` - Default view of be calendar. Can be `monthly` or `daily`.
 
 `use_persian_calendar = No` - Would you like to display calendar in Persian (Iranian) format instead of Gregorian?
 
@@ -43,7 +43,7 @@ ics_event_files = /home/username/.config/vdirsyncer/data/events1.ics,/home/usern
 
 ## Functionality
 
-`birthdays_from_abook = Yes` - Would you like to display birthdays from the contacts in your abook application?
+`birthdays_from_abook = Yes` - Would you like to display birthdays (anniversaries) from the contacts in your abook application?
 
 `privacy_mode = No` - Would you like to start Calcure in the privacy mode, in which all items are obfuscated?
 
@@ -51,13 +51,13 @@ ics_event_files = /home/username/.config/vdirsyncer/data/events1.ics,/home/usern
 
 `show_weather = No` - Would you like to display a weather widget in the top right corner? Note that loading weather slows down the launch.
 
-`weather_city = ` - City for which weather will be loaded. If empty, Calcure will determine it from your IP.
+`weather_city = ` - City for which weather will be loaded. If empty, Calcure will try to get it from your IP.
 
 `show_current_time = No` - Would you like to display a widget with current time?
 
-`show_holidays = Yes` - Would you like to see holidays in specified country?
-
 `one_timer_at_a_time = No` - Would you like to pause all other times when start a new one?
+
+`show_holidays = Yes` - Would you like to see holidays in specified country?
 
 `holiday_country = UnitedStates` - Country for which holidays are loaded. [List of available countries](https://python-holidays.readthedocs.io/en/latest/).
 
