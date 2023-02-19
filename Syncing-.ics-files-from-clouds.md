@@ -1,0 +1,68 @@
+## Syncing .ics file to your computer
+
+Install [vdirsyncer](https://vdirsyncer.pimutils.org/en/stable/index.html) to sync .ics files from your cloud to your computer, for example, using:
+
+```
+pip install vdirsyncer
+```
+
+Create configuration file at `.config/vdirsyncer/config`. The example below is for Nextcloud server. For other servers, see the [tutorials here](https://vdirsyncer.readthedocs.io/en/stable/tutorials/index.html#servers).
+```
+[general]
+status_path = "~/.vdirsyncer/status/"
+
+# Sync events
+
+[pair events]
+a = "events_local"
+b = "events_remote"
+collections = null
+
+[storage events_local]
+type = "singlefile"
+path = "~/.config/vdirsyncer/data/events.ics"
+
+[storage events_remote]
+type = "caldav"
+url = "https://nextcloud.yourserver.com/remote.php/dav/calendars/admin/personal"
+username = "..."
+password = "..." # this is your app password in nextcloud
+
+
+# Sync tasks
+
+[pair tasks]
+a = "tasks_local"
+b = "tasks_remote"
+collections = null
+
+[storage tasks_local]
+type = "singlefile"
+path = "~/.config/vdirsyncer/data/tasks.ics"
+
+[storage tasks_remote]
+type = "caldav"
+url = "https://nextcloud.yourserver.com/remote.php/dav/calendars/admin/tasks/"
+username = "..."
+password = "..." # this is your app password in nextcloud
+
+```
+
+After creating the config file, run the following to discover the config:
+```
+vdirsyncer discover
+```
+Agree to create all necessary files and folders and run the following to sync:
+```
+vdirsyncer sync
+```
+This should sync your tasks and events into `.config/vdirsyncer/data`. If there are any sync issues, try deleting all synced files and deleting `.local/share/vdirsyncer` folder, and restart from `vdirsyncer discover`.
+
+
+## Reading from .ics file in Calcure
+
+Now add links to these files in your calcure config at `.config/calcure/config.ini`:
+```
+ics_task_files = /home/r/.config/vdirsyncer/data/tasks.ics
+ics_event_files = /home/r/.config/vdirsyncer/data/events.ics
+```
