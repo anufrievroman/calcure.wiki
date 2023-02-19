@@ -14,6 +14,12 @@ calcurse_todo_file = /home/username/.local/share/calcurse/todo
 calcurse_events_file = /home/username/.local/share/calcurse/apts
 taskwarrior_folder = /home/username/.task
 ```
+[Synced .ics files](https://github.com/anufrievroman/calcure/wiki/Syncing-.ics-files-from-clouds) of tasks and events (can be multiple comma separated files):
+
+```
+ics_task_files = /home/username/.config/vdirsyncer/data/tasks1.ics,/home/username/.config/vdirsyncer/data/tasks2.ics
+ics_event_files = /home/username/.config/vdirsyncer/data/events1.ics,/home/username/.config/vdirsyncer/data/events2.ics
+```
 
 ## General settings
 
