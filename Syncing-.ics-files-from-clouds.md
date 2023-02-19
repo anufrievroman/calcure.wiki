@@ -56,7 +56,7 @@ Agree to create all necessary files and folders and run the following to sync:
 ```
 vdirsyncer sync
 ```
-This should sync your tasks and events into `.config/vdirsyncer/data`. If there are any sync issues, try deleting all synced files and deleting `.local/share/vdirsyncer` folder, and restart from `vdirsyncer discover`.
+This should sync your tasks and events into `.config/vdirsyncer/data`. If there are any sync issues, try deleting all synced files and deleting `.vdirsyncer` folder, and restart from `vdirsyncer discover`.
 
 
 ## Reading from .ics file in Calcure
@@ -66,3 +66,4 @@ Now add links to these files in your calcure config at `.config/calcure/config.i
 ics_task_files = /home/r/.config/vdirsyncer/data/tasks.ics
 ics_event_files = /home/r/.config/vdirsyncer/data/events.ics
 ```
+Run `calcure`.
