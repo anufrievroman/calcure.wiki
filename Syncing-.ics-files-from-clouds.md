@@ -70,16 +70,25 @@ Now add links to these files in your calcure config at `.config/calcure/config.i
 ics_task_files = /home/username/.config/vdirsyncer/data/tasks.ics
 ics_event_files = /home/username/.config/vdirsyncer/data/events.ics
 ```
+If you want sync more than one file, multiple files can separated by a comma without space:
+
+```
+ics_task_files = /home/username/.config/vdirsyncer/data/tasks1.ics,/home/username/.config/vdirsyncer/data/tasks2.ics
+ics_event_files = /home/username/.config/vdirsyncer/data/events1.ics,/home/username/.config/vdirsyncer/data/events2.ics
+```
+
 Run `calcure` and you should see the synced tasks and events.
 
 ## Syncing periodically
 
-To periodically update ics file run (more details [here](http://vdirsyncer.pimutils.org/en/stable/tutorials/systemd-timer.html):
+To periodically update synced .ics files run (more details [here](http://vdirsyncer.pimutils.org/en/stable/tutorials/systemd-timer.html)):
+
 ```
 systemctl --user enable vdirsyncer.timer
 ```
 
 ## Troubleshooting
 
-- If there are any sync issues, try deleting all synced files and deleting `.vdirsyncer` folder, and restart from `vdirsyncer discover`.
-- If calcure crashes with error `ValueError: A VCALENDAR must have at most one PRODID`, that means in your ics file there is more than one PRODID line. This sometimes happen in the Nextcloud. Of there might be no PRODID line, which may happen in icloud. This is a known error, which occurs in vdirsyncer. This error is mostly fixed.
+- If there are any sync issues, try deleting all synced files and `.vdirsyncer` folder in your home directory. Then, restart from `vdirsyncer discover`.
+- If calcure crashes with error `ValueError: A VCALENDAR must have at most one PRODID`, that means in your ics file there is more than one PRODID line. This sometimes happen in the Nextcloud. This is a known error, which occurs in vdirsyncer. This error is mostly fixed.
+- If calcure crashes with error `ValueError: A VCALENDAR must have at least one PRODID`, there might be no PRODID line in your ics file, which may happen in icloud. If that occurs, please report in issues with an example of the ics file.
