@@ -73,4 +73,4 @@ Run `calcure`.
 
 ## Troubleshooting
 - If there are any sync issues, try deleting all synced files and deleting `.vdirsyncer` folder, and restart from `vdirsyncer discover`.
-- If calcure crashes with error `ValueError: A VCALENDAR must have at most one PRODID`, that means in your ics file there is more that one PRODID line. This sometimes happen in the Nextcloud. Of there might be no PRODID line, which may happen in icloud. This is a known error, which occurs in py-ics library. We are working to find a solution.
+- If calcure crashes with error `ValueError: A VCALENDAR must have at most one PRODID`, that means in your ics file there is more that one PRODID line. This sometimes happen in the Nextcloud. Of there might be no PRODID line, which may happen in icloud. This is a known error, which occurs in vdirsyncer. This error is mostly fixed.
