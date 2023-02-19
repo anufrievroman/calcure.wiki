@@ -66,8 +66,8 @@ This should sync your tasks and events into `.config/vdirsyncer/data`.
 
 Now add links to these files in your calcure config at `.config/calcure/config.ini`:
 ```
-ics_task_files = /home/r/.config/vdirsyncer/data/tasks.ics
-ics_event_files = /home/r/.config/vdirsyncer/data/events.ics
+ics_task_files = /home/username/.config/vdirsyncer/data/tasks.ics
+ics_event_files = /home/username/.config/vdirsyncer/data/events.ics
 ```
 Run `calcure`.
 
