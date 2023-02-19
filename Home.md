@@ -8,3 +8,4 @@ In this wiki, you'll find most of what you need to know about Calcure.
 - [Key bindings](https://github.com/anufrievroman/calcure/wiki/Key-bindings)
 - [User arguments](https://github.com/anufrievroman/calcure/wiki/User-arguments)
 - [Contribution](https://github.com/anufrievroman/calcure/wiki/Contribution)
+- [Syncing with clouds](https://github.com/anufrievroman/calcure/wiki/Syncing-.ics-files-from-clouds)
