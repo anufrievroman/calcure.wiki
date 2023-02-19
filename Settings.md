@@ -25,7 +25,7 @@ ics_event_files = /home/username/.config/vdirsyncer/data/events1.ics,/home/usern
 
 `split_screen = Yes` - Would you like to start Calcure with a split calendar/journal view?
 
-`language = en` - Language of application. At the moment only English (en), French (fr), Russian (ru), and Italian (it) are supported.
+`language = en` - Language of application. At the moment we support: English (en), French (fr), Russian (ru), and Italian (it), Chinese (zh), Turkish (tr), and Brazilian Portuguese (br).
 
 `default_view = calendar` - Default screen on which the program starts. Alternative values are: `journal` or `help`
 
