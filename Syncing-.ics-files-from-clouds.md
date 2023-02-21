@@ -9,13 +9,14 @@ Install [vdirsyncer](https://vdirsyncer.pimutils.org/en/stable/index.html) to sy
 pip install vdirsyncer
 ```
 
-Create configuration file at `.config/vdirsyncer/config`. The example below is for Nextcloud server. For other servers, see the [tutorials here](https://vdirsyncer.readthedocs.io/en/stable/tutorials/index.html#servers). Note, that you must sync different calendars into different files, i.e. for example, if you have a personal and work calendars, you need to create different sync records. Example below shows a typical record:
+Create configuration file at `.config/vdirsyncer/config`. The example below is for Nextcloud server. For other servers, see the [tutorials here](https://vdirsyncer.readthedocs.io/en/stable/tutorials/index.html#servers). Note, that you must sync different calendars into different files, i.e. for example, if you have a personal and work calendars, you need to create different sync records. The example below shows typical records to sync two calendars, work and personal:
 
 ```
 [general]
 status_path = "~/.vdirsyncer/status/"
 
-# Sync personal events
+
+# Sync personal events:
 
 [pair events_personal]
 a = "events_personal_local"
@@ -24,7 +25,7 @@ collections = null
 
 [storage events_personal_local]
 type = "singlefile"
-path = "~/.config/vdirsyncer/data/events.ics"
+path = "~/.config/vdirsyncer/data/events_personal.ics"
 
 [storage events_personal_remote]
 type = "caldav"
@@ -33,7 +34,25 @@ username = "..."
 password = "..." # this is your app password in nextcloud
 
 
-# Sync tasks
+# Sync work events:
+
+[pair events_work]
+a = "events_work_local"
+b = "events_work_remote"
+collections = null
+
+[storage events_work_local]
+type = "singlefile"
+path = "~/.config/vdirsyncer/data/events_work.ics"
+
+[storage events_work_remote]
+type = "caldav"
+url = "https://nextcloud.yourserver.com/remote.php/dav/calendars/admin/work" # this points to work calendar (not all calendars)
+username = "..."
+password = "..." # this is your app password in nextcloud
+
+
+# Sync tasks:
 
 [pair tasks]
 a = "tasks_local"
@@ -68,13 +87,12 @@ This should sync your tasks and events into `.config/vdirsyncer/data`.
 Now add links to these files in your calcure config at `.config/calcure/config.ini`:
 ```
 ics_task_files = /home/username/.config/vdirsyncer/data/tasks.ics
-ics_event_files = /home/username/.config/vdirsyncer/data/events.ics
+ics_event_files = /home/username/.config/vdirsyncer/data/events_personal.ics
 ```
-If you want to sync more than one file, multiple files must be separated by a comma without a space:
+If you want to sync more than one file, multiple files must be separated by a comma without a space, like this:
 
 ```
-ics_task_files = /home/username/.config/vdirsyncer/data/tasks1.ics,/home/username/.config/vdirsyncer/data/tasks2.ics
-ics_event_files = /home/username/.config/vdirsyncer/data/events1.ics,/home/username/.config/vdirsyncer/data/events2.ics
+ics_event_files = /home/username/.config/vdirsyncer/data/events_personal.ics,/home/username/.config/vdirsyncer/data/events_work.ics
 ```
 
 Run `calcure` and you should see the synced tasks and events. If nothing appeared, there must have been an error. Double check everything. If nothing helps, open an issue on github and provide your configs (without passwords), I'll try to help.
