@@ -1,4 +1,4 @@
-Calcure can sync to some cloud calendars in read only regime. To do that, you need to sync .ics file to your computer and point calcure to it. Below are the steps to do that:
+Calcure can sync with some cloud calendars in read-only regime. That is you can view your task and events, but not edit. To do that, you need to sync your .ics files to your computer and point calcure to it. Below are the steps to do that:
 
 
 ## Syncing .ics file to your computer
@@ -9,26 +9,26 @@ Install [vdirsyncer](https://vdirsyncer.pimutils.org/en/stable/index.html) to sy
 pip install vdirsyncer
 ```
 
-Create configuration file at `.config/vdirsyncer/config`. The example below is for Nextcloud server. For other servers, see the [tutorials here](https://vdirsyncer.readthedocs.io/en/stable/tutorials/index.html#servers).
+Create configuration file at `.config/vdirsyncer/config`. The example below is for Nextcloud server. For other servers, see the [tutorials here](https://vdirsyncer.readthedocs.io/en/stable/tutorials/index.html#servers). Note, that you must sync different calendars into different files, i.e. for example, if you have a personal and work calendars, you need to create different sync records. Example below shows a typical record:
 
 ```
 [general]
 status_path = "~/.vdirsyncer/status/"
 
-# Sync events
+# Sync personal events
 
-[pair events]
-a = "events_local"
-b = "events_remote"
+[pair events_personal]
+a = "events_personal_local"
+b = "events_personal_remote"
 collections = null
 
-[storage events_local]
+[storage events_personal_local]
 type = "singlefile"
 path = "~/.config/vdirsyncer/data/events.ics"
 
-[storage events_remote]
+[storage events_personal_remote]
 type = "caldav"
-url = "https://nextcloud.yourserver.com/remote.php/dav/calendars/admin/personal"
+url = "https://nextcloud.yourserver.com/remote.php/dav/calendars/admin/personal" # this points to personal calendar (not all calendars)
 username = "..."
 password = "..." # this is your app password in nextcloud
 
@@ -70,14 +70,14 @@ Now add links to these files in your calcure config at `.config/calcure/config.i
 ics_task_files = /home/username/.config/vdirsyncer/data/tasks.ics
 ics_event_files = /home/username/.config/vdirsyncer/data/events.ics
 ```
-If you want sync more than one file, multiple files can separated by a comma without space:
+If you want to sync more than one file, multiple files must be separated by a comma without a space:
 
 ```
 ics_task_files = /home/username/.config/vdirsyncer/data/tasks1.ics,/home/username/.config/vdirsyncer/data/tasks2.ics
 ics_event_files = /home/username/.config/vdirsyncer/data/events1.ics,/home/username/.config/vdirsyncer/data/events2.ics
 ```
 
-Run `calcure` and you should see the synced tasks and events.
+Run `calcure` and you should see the synced tasks and events. If nothing appeared, there must have been an error. Double check everything. If nothing helps, open an issue on github and provide your configs (without passwords), I'll try to help.
 
 ## Syncing periodically
 
